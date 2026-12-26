@@ -1,0 +1,8 @@
+Package: com.stax.welcome
+Name: STAXWelcome
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: STAX welcome popup
+Maintainer: STAX0
+Author: STAX0
+Section: Tweaks
